@@ -1,0 +1,1 @@
+User-supplied assets, local prototype only. Kevin Iglesias — Human Basic Motions (idle, walk, run, turn, source avatar and masks); POLYGON city pack — selected prefab dependency closure; CityAssets — selected textures. Verify each package license before public distribution. Original GUIDs and importer metadata retained where supplied.
